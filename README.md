@@ -20,7 +20,7 @@ The front-end features a custom-designed **Glassmorphism (Liquid Glass)** style 
   
   <table>
     <tr>
-      <td><img src="./Screenshots/ima1.png" width="300"><p align="center">Page 1</p></td>
+      <td><img src="./Screenshots/img1.png" width="300"><p align="center">Page 1</p></td>
       <td><img src="./Screenshots/img2.png" width="300"><p align="center">Page 2</p></td>
       <td><img src="./Screenshots/img3.png" width="300"><p align="center">Page 3</p></td>
     </tr>
