@@ -20,24 +20,24 @@ The front-end features a custom-designed **Glassmorphism (Liquid Glass)** style 
   
   <table>
     <tr>
-      <td><img src="./screenshots/ima1.png" width="300"><p align="center">Page 1</p></td>
-      <td><img src="./screenshots/img2.png" width="300"><p align="center">Page 2</p></td>
-      <td><img src="./screenshots/img3.png" width="300"><p align="center">Page 3</p></td>
+      <td><img src="./Screenshots/ima1.png" width="300"><p align="center">Page 1</p></td>
+      <td><img src="./Screenshots/img2.png" width="300"><p align="center">Page 2</p></td>
+      <td><img src="./Screenshots/img3.png" width="300"><p align="center">Page 3</p></td>
     </tr>
     <tr>
-      <td><img src="./screenshots/img4.png" width="300"><p align="center">Page 4</p></td>
-      <td><img src="./screenshots/img5.png" width="300"><p align="center">Page 5</p></td>
-      <td><img src="./screenshots/img6.png" width="300"><p align="center">Page 6</p></td>
+      <td><img src="./Screenshots/img4.png" width="300"><p align="center">Page 4</p></td>
+      <td><img src="./Screenshots/img5.png" width="300"><p align="center">Page 5</p></td>
+      <td><img src="./Screenshots/img6.png" width="300"><p align="center">Page 6</p></td>
     </tr>
     <tr>
-      <td><img src="./screenshots/img7.png" width="300"><p align="center">Page 7</p></td>
-      <td><img src="./screenshots/img8.png" width="300"><p align="center">Page 8</p></td>
-      <td><img src="./screenshots/img9.png" width="300"><p align="center">Page 9</p></td>
+      <td><img src="./Screenshots/img7.png" width="300"><p align="center">Page 7</p></td>
+      <td><img src="./Screenshots/img8.png" width="300"><p align="center">Page 8</p></td>
+      <td><img src="./Screenshots/img9.png" width="300"><p align="center">Page 9</p></td>
     </tr>
     <tr>
-      <td><img src="./screenshots/img10.png" width="300"><p align="center">Page 10</p></td>
-      <td><img src="./screenshots/img11.png" width="300"><p align="center">Page 11</p></td>
-      <td><img src="./screenshots/img12.png" width="300"><p align="center">Page 12</p></td>
+      <td><img src="./Screenshots/img10.png" width="300"><p align="center">Page 10</p></td>
+      <td><img src="./Screenshots/img11.png" width="300"><p align="center">Page 11</p></td>
+      <td><img src="./Screenshots/img12.png" width="300"><p align="center">Page 12</p></td>
     </tr>
   </table>
 </details>
@@ -61,4 +61,3 @@ In addition to the official document, you can access the presentation slides use
 - **Front-end:** HTML5, CSS3 (Liquid Glassmorphism), Bootstrap 5, JavaScript.
 - **Back-end:** PHP (OOP/Procedural).
 - **Database:** MySQL.
-
