@@ -15,7 +15,7 @@ The front-end features a custom-designed **Glassmorphism (Liquid Glass)** style 
 
 ## 📸 Screenshots & Preview
 <details>
-  <summary><b>📐 Click to view all 12 project screenshots</b></summary>
+  <summary><b>📐 Click to view all 11 project screenshots</b></summary>
   <br>
   
   <table>
@@ -37,7 +37,7 @@ The front-end features a custom-designed **Glassmorphism (Liquid Glass)** style 
     <tr>
       <td><img src="./Screenshots/img10.png" width="300"><p align="center">Page 10</p></td>
       <td><img src="./Screenshots/img11.png" width="300"><p align="center">Page 11</p></td>
-      <td><img src="./Screenshots/img12.png" width="300"><p align="center">Page 12</p></td>
+     
     </tr>
   </table>
 </details>
