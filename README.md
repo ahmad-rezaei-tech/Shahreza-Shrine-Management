@@ -41,20 +41,20 @@ The front-end features a custom-designed **Glassmorphism (Liquid Glass)** style 
     </tr>
   </table>
 </details>
-*(Note: You can add or replace screenshots in the `./screenshots/` folder).*
+*(Note: You can add or replace screenshots in the `./Screenshots/` folder).*
 
 ---
 
 ## 📄 Project Documentation
 The complete and official academic project documentation is available. It includes system analysis, database design, and technical specifications.
 
-👉 **[Read the Full PDF Documentation (Persian)](./docs/project-document.pdf)** 📄✨
+👉 **[Read the Full PDF Documentation (Persian)](./docs/Document.pdf)** 📄✨
 
 ---
 ## 📊 Presentation Slides (Defense PowerPoint)
 In addition to the official document, you can access the presentation slides used during our final project defense:
 
-👉 **[View Slides in PDF (Quick Preview)](./docs/project_presentation.pdf)** 💻✨ (Optimized for viewing directly on GitHub with all styles and Persian fonts preserved)
+👉 **[View Slides in PDF (Quick Preview)](./docs/Presentation.pdf)** 💻✨ (Optimized for viewing directly on GitHub with all styles and Persian fonts preserved)
 ---
 
 ## 🛠️ Tech Stack & Architecture
