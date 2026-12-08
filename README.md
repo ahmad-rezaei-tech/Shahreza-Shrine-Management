@@ -54,7 +54,7 @@ The complete and official academic project documentation is available. It includ
 ## 📊 Presentation Slides (Defense PowerPoint)
 In addition to the official document, you can access the presentation slides used during our final project defense:
 
-👉 **[View Slides in PDF (Quick Preview)](./docs/Presentation.pdf)** 💻✨ (Optimized for viewing directly on GitHub with all styles and Persian fonts preserved)
+👉 **[View Slides in PDF (Quick Preview)](./docs/PowerPoint.pdf)** 💻✨ (Optimized for viewing directly on GitHub with all styles and Persian fonts preserved)
 ---
 
 ## 🛠️ Tech Stack & Architecture
